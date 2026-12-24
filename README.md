@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/icone.png" alt="IA24, De Zéro à Héros en 24 étapes" width="150">
+  <img src="docs/assets/logo.png" alt="IA24, De Zéro à Héros en 24 étapes" width="150">
 </p>
 
 <h1 align="center">IA24 · Bonus : faire parler les données</h1>
